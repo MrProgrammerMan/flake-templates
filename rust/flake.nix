@@ -1,12 +1,12 @@
 {
   inputs = {
-    nixpkgs.url = "github:mrprogrammerman/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     flake-parts.url = "github:hercules-ci/flake-parts";
+    import-tree.url = "github:vic/import-tree";
     fenix = {
       url = "github:nix-community/fenix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    import-tree.url = "github:vic/import-tree";
   };
   outputs = inputs:
     inputs.flake-parts.lib.mkFlake { inherit inputs; }
