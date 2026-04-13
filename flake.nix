@@ -1,6 +1,11 @@
 {
   outputs = {...}: {
     templates = {
+      haskell = {
+        path = ./haskell;
+        description = "A dev environment for Haskell projects.";
+      };
+
       java = {
         path = ./java;
         description = "A dev environment for Java projects.";
@@ -13,7 +18,7 @@
 
       rust = {
         path = ./rust;
-        description = "A dev environment for rus projects. Uses fenix with support for wasm and nightly features.";
+        description = "A dev environment for Rust projects. Uses fenix with support for wasm and nightly features.";
       };
 
       typix = {
