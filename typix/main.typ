@@ -2,6 +2,18 @@
 #set text(size: 11pt)
 
 #align(center)[
-  #text(1.6em, weight: "bold")[Typix report] \
-  Lorem ipsum dolor sit amet...
+  #text(2em, weight: "bold")[Typix report] \
+  #v(10pt)
+  Jonas Hazeland Baugerud \
+  #datetime.today().display()
 ]
+
+#pagebreak()
+
+#align(center)[
+  #figure[
+    #image("diagrams/image.png")
+  ]
+]
+
+#raw(read("code/scheme.scm"), lang: "scheme", block: true)
