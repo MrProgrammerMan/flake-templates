@@ -1,4 +1,4 @@
-{ ... }: {
+{...}: {
   flake.typstargs = {
     typstSource = "./main.typ";
     fontPaths = [
@@ -12,6 +12,14 @@
       #   dest = "icons";
       #   src = "${inputs.font-awesome}/svgs/regular";
       # }
+      {
+        dest = "diagrams";
+        src = ../diagrams;
+      }
+      {
+        dest = "code";
+        src = ../code;
+      }
     ];
   };
 }
